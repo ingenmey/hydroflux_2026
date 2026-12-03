@@ -1,0 +1,503 @@
+
+  ╔═════════════════════════════════════╗
+  ║                            (        ║
+  ║                             \       ║
+  ║        Đ Y A N A             )      ║
+  ║    Dynamics Analyzer    »»------->  ║
+  ║       ver. 0.1.2             )      ║
+  ║                             /       ║
+  ║                            (        ║
+  ╚═════════════════════════════════════╝
+
+Started: 2026-11-27 18:01:14 CET
+Trajectory: /mnt/d/2026_koh/trajs/koh/PBE0/1-PBE0/KOH_PBE0_1_prod-pos-1.xyz (xyz)
+Output dir: /mnt/d/2026_koh/trajs/koh/PBE0/1-PBE0/dyana/idcf/int
+Console log: /mnt/d/2026_koh/trajs/koh/PBE0/1-PBE0/dyana/idcf/int/dyana.log
+Command: python /home/ingenmey/d/python/dyana/main.py ../../../KOH_PBE0_1_prod-pos-1.xyz -i input.log
+Input log: /mnt/d/2026_koh/trajs/koh/PBE0/1-PBE0/dyana/idcf/int/input.log
+
+Topology Setup
+Enter cell vector length in X dimension (in Angstrom):  17.1100
+Enter cell vector length in Y dimension (in Angstrom):  17.1100
+Enter cell vector length in Z dimension (in Angstrom):  17.1100
+
+Cell vectors: a=17.1100  b=17.1100  c=17.1100
+
+> Running compound recognition...
+
+Detected compound types:
+  1: H2O (Number: 59)
+  2: H3O2 (Number: 5)
+  3: HO (Number: 59)
+  4: K (Number: 64)
+
+Compound 1 (H2O) bond length matrix:
+           H1       H2       O1
+   H1      -        -     1.0127
+   H2      -        -     1.0255
+   O1   1.0127   1.0255      -  
+
+Compound 2 (H3O2) bond length matrix:
+           H1       H2       H3       O1       O2
+   H1      -        -        -     1.2129   1.2254
+   H2      -        -        -     0.9778      -  
+   H3      -        -        -        -     0.9795
+   O1   1.2129   0.9778      -        -        -  
+   O2   1.2254      -     0.9795      -        -  
+
+Compound 3 (HO) bond length matrix:
+           H1       O1
+   H1      -     0.9710
+   O1   0.9710      -  
+
+Compound 4 (K) bond length matrix:
+           K1
+   K1      -  
+
+Draw compounds to PDF? [No] 
+Accept these molecules (y) or change something (n) [Yes] n
+Break bonds (1) or repeat molecule recognition at specific frame (2)? [1] 
+
+Current compounds:
+  1: H2O (Number: 59)
+  2: H3O2 (Number: 5)
+  3: HO (Number: 59)
+  4: K (Number: 64)
+Which compound to modify? [[done]] 1
+Break specific bonds (1) or all bonds (2) in compound 1 (H2O)? [1] 2
++ Added forbidden bonds for all bonds in compound 1 (H2O).
+
+Current compounds:
+  1: H2O (Number: 59)
+  2: H3O2 (Number: 5)
+  3: HO (Number: 59)
+  4: K (Number: 64)
+Which compound to modify? [[done]] 2
+Break specific bonds (1) or all bonds (2) in compound 2 (H3O2)? [1] 2
++ Added forbidden bonds for all bonds in compound 2 (H3O2).
+
+Current compounds:
+  1: H2O (Number: 59)
+  2: H3O2 (Number: 5)
+  3: HO (Number: 59)
+  4: K (Number: 64)
+Which compound to modify? [[done]] 3
+Break specific bonds (1) or all bonds (2) in compound 3 (HO)? [1] 2
++ Added forbidden bonds for all bonds in compound 3 (HO).
+
+Current compounds:
+  1: H2O (Number: 59)
+  2: H3O2 (Number: 5)
+  3: HO (Number: 59)
+  4: K (Number: 64)
+Which compound to modify? [[done]] 
+
+> Running compound recognition...
+
+Detected compound types:
+  1: H (Number: 192)
+  2: K (Number: 64)
+  3: O (Number: 128)
+
+Compound 1 (H) bond length matrix:
+           H1
+   H1      -  
+
+Compound 2 (K) bond length matrix:
+           K1
+   K1      -  
+
+Compound 3 (O) bond length matrix:
+           O1
+   O1      -  
+
+Draw compounds to PDF? [No] 
+Accept these molecules (y) or change something (n) [Yes] 
++ Accepted compound list.
+
+Available Analyses
+Static
+  rdf: Radial distribution function
+  adf: Angular distribution function
+  cdf: Combined distribution function
+  dens: Particle density
+  ncount: Resolved neighbour-count probability
+  perc: Hydrogen-bond percolation pathway analysis
+  cluster: Cluster composition histogram
+  sdf: Spatial distribution function
+  psdf: Pseudo spatial distribution function
+Dynamic
+  pccf: Proton coupling / transfer-chain correlation
+  ptnc: Neighbour-count profile around proton-transfer events
+  ptxyz: Temporary XYZ trajectories around proton-transfer events
+  ptsdf: Transfer-window spatial distribution function
+  ptpsdf: Transfer-window pseudo spatial distribution function
+  dacf: Dimer existence autocorrelation function
+  idcf: Identity autocorrelation function
+  cmsd: Charge mean-square displacement
+  hbond: Reactive hydrogen-bond dynamics
+Local Structure
+  top: Tetrahedral order parameter
+  lsi: Local structure index
+  q6: Steinhardt q6/Q6 order parameter
+
+Choose an analysis:  idcf
+
+Analysis Setup
+> IDCF assumes a static topology with transferable protons already separated during the initial topology setup.
+> Per-frame molecule recognition is disabled; only coordinates are updated during the frame loop.
+
+Available compounds:
+  1: H (Number: 192)
+  2: K (Number: 64)
+  3: O (Number: 128)
+
+Choose the compounds with transferable protons (comma-separated numbers):  1
+Available labels: H1
+Which atom(s) in proton compound 1 (H)? (comma-separated)  H
+
+Available compounds:
+  1: H (Number: 192)
+  2: K (Number: 64)
+  3: O (Number: 128)
+
+Choose the compounds that may accept protons (comma-separated numbers):  3
+Available labels: O1
+Which atom(s) in acceptor compound 3 (O)? (comma-separated)  O
+Track acceptor identities by molecule or by individual site? (molecule/site) [molecule] 
+Maximum proton-acceptor bond distance (Angstrom; 0 disables the cutoff): [none] 
+Use the continuous autocorrelation function? [No] 
+Apply the equilibrium correction? [Yes] 
+Enter the maximum correlation depth (frames):  [100] 10000
+Time between input trajectory frames (fs), before stride: [1.0] 0.5
+Calculate an identity lifetime histogram? [No] 
+
+Frame Loop
+> Per-frame molecule recognition is disabled for this analysis.
+In which trajectory frame to start processing the trajectory? [1] 
+How many trajectory frames to read (from this position on)? [all] 
+Use every n-th read trajectory frame for the analysis: [1] 
+
+Run
+Running analysis...
+... Processed 100 frames (current frame 100)
+... Processed 200 frames (current frame 200)
+... Processed 300 frames (current frame 300)
+... Processed 400 frames (current frame 400)
+... Processed 500 frames (current frame 500)
+... Processed 600 frames (current frame 600)
+... Processed 700 frames (current frame 700)
+... Processed 800 frames (current frame 800)
+... Processed 900 frames (current frame 900)
+... Processed 1000 frames (current frame 1000)
+... Processed 1100 frames (current frame 1100)
+... Processed 1200 frames (current frame 1200)
+... Processed 1300 frames (current frame 1300)
+... Processed 1400 frames (current frame 1400)
+... Processed 1500 frames (current frame 1500)
+... Processed 1600 frames (current frame 1600)
+... Processed 1700 frames (current frame 1700)
+... Processed 1800 frames (current frame 1800)
+... Processed 1900 frames (current frame 1900)
+... Processed 2000 frames (current frame 2000)
+... Processed 2100 frames (current frame 2100)
+... Processed 2200 frames (current frame 2200)
+... Processed 2300 frames (current frame 2300)
+... Processed 2400 frames (current frame 2400)
+... Processed 2500 frames (current frame 2500)
+... Processed 2600 frames (current frame 2600)
+... Processed 2700 frames (current frame 2700)
+... Processed 2800 frames (current frame 2800)
+... Processed 2900 frames (current frame 2900)
+... Processed 3000 frames (current frame 3000)
+... Processed 3100 frames (current frame 3100)
+... Processed 3200 frames (current frame 3200)
+... Processed 3300 frames (current frame 3300)
+... Processed 3400 frames (current frame 3400)
+... Processed 3500 frames (current frame 3500)
+... Processed 3600 frames (current frame 3600)
+... Processed 3700 frames (current frame 3700)
+... Processed 3800 frames (current frame 3800)
+... Processed 3900 frames (current frame 3900)
+... Processed 4000 frames (current frame 4000)
+... Processed 4100 frames (current frame 4100)
+... Processed 4200 frames (current frame 4200)
+... Processed 4300 frames (current frame 4300)
+... Processed 4400 frames (current frame 4400)
+... Processed 4500 frames (current frame 4500)
+... Processed 4600 frames (current frame 4600)
+... Processed 4700 frames (current frame 4700)
+... Processed 4800 frames (current frame 4800)
+... Processed 4900 frames (current frame 4900)
+... Processed 5000 frames (current frame 5000)
+... Processed 5100 frames (current frame 5100)
+... Processed 5200 frames (current frame 5200)
+... Processed 5300 frames (current frame 5300)
+... Processed 5400 frames (current frame 5400)
+... Processed 5500 frames (current frame 5500)
+... Processed 5600 frames (current frame 5600)
+... Processed 5700 frames (current frame 5700)
+... Processed 5800 frames (current frame 5800)
+... Processed 5900 frames (current frame 5900)
+... Processed 6000 frames (current frame 6000)
+... Processed 6100 frames (current frame 6100)
+... Processed 6200 frames (current frame 6200)
+... Processed 6300 frames (current frame 6300)
+... Processed 6400 frames (current frame 6400)
+... Processed 6500 frames (current frame 6500)
+... Processed 6600 frames (current frame 6600)
+... Processed 6700 frames (current frame 6700)
+... Processed 6800 frames (current frame 6800)
+... Processed 6900 frames (current frame 6900)
+... Processed 7000 frames (current frame 7000)
+... Processed 7100 frames (current frame 7100)
+... Processed 7200 frames (current frame 7200)
+... Processed 7300 frames (current frame 7300)
+... Processed 7400 frames (current frame 7400)
+... Processed 7500 frames (current frame 7500)
+... Processed 7600 frames (current frame 7600)
+... Processed 7700 frames (current frame 7700)
+... Processed 7800 frames (current frame 7800)
+... Processed 7900 frames (current frame 7900)
+... Processed 8000 frames (current frame 8000)
+... Processed 8100 frames (current frame 8100)
+... Processed 8200 frames (current frame 8200)
+... Processed 8300 frames (current frame 8300)
+... Processed 8400 frames (current frame 8400)
+... Processed 8500 frames (current frame 8500)
+... Processed 8600 frames (current frame 8600)
+... Processed 8700 frames (current frame 8700)
+... Processed 8800 frames (current frame 8800)
+... Processed 8900 frames (current frame 8900)
+... Processed 9000 frames (current frame 9000)
+... Processed 9100 frames (current frame 9100)
+... Processed 9200 frames (current frame 9200)
+... Processed 9300 frames (current frame 9300)
+... Processed 9400 frames (current frame 9400)
+... Processed 9500 frames (current frame 9500)
+... Processed 9600 frames (current frame 9600)
+... Processed 9700 frames (current frame 9700)
+... Processed 9800 frames (current frame 9800)
+... Processed 9900 frames (current frame 9900)
+... Processed 10000 frames (current frame 10000)
+... Processed 10100 frames (current frame 10100)
+... Processed 10200 frames (current frame 10200)
+... Processed 10300 frames (current frame 10300)
+... Processed 10400 frames (current frame 10400)
+... Processed 10500 frames (current frame 10500)
+... Processed 10600 frames (current frame 10600)
+... Processed 10700 frames (current frame 10700)
+... Processed 10800 frames (current frame 10800)
+... Processed 10900 frames (current frame 10900)
+... Processed 11000 frames (current frame 11000)
+... Processed 11100 frames (current frame 11100)
+... Processed 11200 frames (current frame 11200)
+... Processed 11300 frames (current frame 11300)
+... Processed 11400 frames (current frame 11400)
+... Processed 11500 frames (current frame 11500)
+... Processed 11600 frames (current frame 11600)
+... Processed 11700 frames (current frame 11700)
+... Processed 11800 frames (current frame 11800)
+... Processed 11900 frames (current frame 11900)
+... Processed 12000 frames (current frame 12000)
+... Processed 12100 frames (current frame 12100)
+... Processed 12200 frames (current frame 12200)
+... Processed 12300 frames (current frame 12300)
+... Processed 12400 frames (current frame 12400)
+... Processed 12500 frames (current frame 12500)
+... Processed 12600 frames (current frame 12600)
+... Processed 12700 frames (current frame 12700)
+... Processed 12800 frames (current frame 12800)
+... Processed 12900 frames (current frame 12900)
+... Processed 13000 frames (current frame 13000)
+... Processed 13100 frames (current frame 13100)
+... Processed 13200 frames (current frame 13200)
+... Processed 13300 frames (current frame 13300)
+... Processed 13400 frames (current frame 13400)
+... Processed 13500 frames (current frame 13500)
+... Processed 13600 frames (current frame 13600)
+... Processed 13700 frames (current frame 13700)
+... Processed 13800 frames (current frame 13800)
+... Processed 13900 frames (current frame 13900)
+... Processed 14000 frames (current frame 14000)
+... Processed 14100 frames (current frame 14100)
+... Processed 14200 frames (current frame 14200)
+... Processed 14300 frames (current frame 14300)
+... Processed 14400 frames (current frame 14400)
+... Processed 14500 frames (current frame 14500)
+... Processed 14600 frames (current frame 14600)
+... Processed 14700 frames (current frame 14700)
+... Processed 14800 frames (current frame 14800)
+... Processed 14900 frames (current frame 14900)
+... Processed 15000 frames (current frame 15000)
+... Processed 15100 frames (current frame 15100)
+... Processed 15200 frames (current frame 15200)
+... Processed 15300 frames (current frame 15300)
+... Processed 15400 frames (current frame 15400)
+... Processed 15500 frames (current frame 15500)
+... Processed 15600 frames (current frame 15600)
+... Processed 15700 frames (current frame 15700)
+... Processed 15800 frames (current frame 15800)
+... Processed 15900 frames (current frame 15900)
+... Processed 16000 frames (current frame 16000)
+... Processed 16100 frames (current frame 16100)
+... Processed 16200 frames (current frame 16200)
+... Processed 16300 frames (current frame 16300)
+... Processed 16400 frames (current frame 16400)
+... Processed 16500 frames (current frame 16500)
+... Processed 16600 frames (current frame 16600)
+... Processed 16700 frames (current frame 16700)
+... Processed 16800 frames (current frame 16800)
+... Processed 16900 frames (current frame 16900)
+... Processed 17000 frames (current frame 17000)
+... Processed 17100 frames (current frame 17100)
+... Processed 17200 frames (current frame 17200)
+... Processed 17300 frames (current frame 17300)
+... Processed 17400 frames (current frame 17400)
+... Processed 17500 frames (current frame 17500)
+... Processed 17600 frames (current frame 17600)
+... Processed 17700 frames (current frame 17700)
+... Processed 17800 frames (current frame 17800)
+... Processed 17900 frames (current frame 17900)
+... Processed 18000 frames (current frame 18000)
+... Processed 18100 frames (current frame 18100)
+... Processed 18200 frames (current frame 18200)
+... Processed 18300 frames (current frame 18300)
+... Processed 18400 frames (current frame 18400)
+... Processed 18500 frames (current frame 18500)
+... Processed 18600 frames (current frame 18600)
+... Processed 18700 frames (current frame 18700)
+... Processed 18800 frames (current frame 18800)
+... Processed 18900 frames (current frame 18900)
+... Processed 19000 frames (current frame 19000)
+... Processed 19100 frames (current frame 19100)
+... Processed 19200 frames (current frame 19200)
+... Processed 19300 frames (current frame 19300)
+... Processed 19400 frames (current frame 19400)
+... Processed 19500 frames (current frame 19500)
+... Processed 19600 frames (current frame 19600)
+... Processed 19700 frames (current frame 19700)
+... Processed 19800 frames (current frame 19800)
+... Processed 19900 frames (current frame 19900)
+... Processed 20000 frames (current frame 20000)
+... Processed 20100 frames (current frame 20100)
+... Processed 20200 frames (current frame 20200)
+... Processed 20300 frames (current frame 20300)
+... Processed 20400 frames (current frame 20400)
+... Processed 20500 frames (current frame 20500)
+... Processed 20600 frames (current frame 20600)
+... Processed 20700 frames (current frame 20700)
+... Processed 20800 frames (current frame 20800)
+... Processed 20900 frames (current frame 20900)
+... Processed 21000 frames (current frame 21000)
+... Processed 21100 frames (current frame 21100)
+... Processed 21200 frames (current frame 21200)
+... Processed 21300 frames (current frame 21300)
+... Processed 21400 frames (current frame 21400)
+... Processed 21500 frames (current frame 21500)
+... Processed 21600 frames (current frame 21600)
+... Processed 21700 frames (current frame 21700)
+... Processed 21800 frames (current frame 21800)
+... Processed 21900 frames (current frame 21900)
+... Processed 22000 frames (current frame 22000)
+... Processed 22100 frames (current frame 22100)
+... Processed 22200 frames (current frame 22200)
+... Processed 22300 frames (current frame 22300)
+... Processed 22400 frames (current frame 22400)
+... Processed 22500 frames (current frame 22500)
+... Processed 22600 frames (current frame 22600)
+... Processed 22700 frames (current frame 22700)
+... Processed 22800 frames (current frame 22800)
+... Processed 22900 frames (current frame 22900)
+... Processed 23000 frames (current frame 23000)
+... Processed 23100 frames (current frame 23100)
+... Processed 23200 frames (current frame 23200)
+... Processed 23300 frames (current frame 23300)
+... Processed 23400 frames (current frame 23400)
+... Processed 23500 frames (current frame 23500)
+... Processed 23600 frames (current frame 23600)
+... Processed 23700 frames (current frame 23700)
+... Processed 23800 frames (current frame 23800)
+... Processed 23900 frames (current frame 23900)
+... Processed 24000 frames (current frame 24000)
+... Processed 24100 frames (current frame 24100)
+... Processed 24200 frames (current frame 24200)
+... Processed 24300 frames (current frame 24300)
+... Processed 24400 frames (current frame 24400)
+... Processed 24500 frames (current frame 24500)
+... Processed 24600 frames (current frame 24600)
+... Processed 24700 frames (current frame 24700)
+... Processed 24800 frames (current frame 24800)
+... Processed 24900 frames (current frame 24900)
+... Processed 25000 frames (current frame 25000)
+... Processed 25100 frames (current frame 25100)
+... Processed 25200 frames (current frame 25200)
+... Processed 25300 frames (current frame 25300)
+... Processed 25400 frames (current frame 25400)
+... Processed 25500 frames (current frame 25500)
+... Processed 25600 frames (current frame 25600)
+... Processed 25700 frames (current frame 25700)
+... Processed 25800 frames (current frame 25800)
+... Processed 25900 frames (current frame 25900)
+... Processed 26000 frames (current frame 26000)
+... Processed 26100 frames (current frame 26100)
+... Processed 26200 frames (current frame 26200)
+... Processed 26300 frames (current frame 26300)
+... Processed 26400 frames (current frame 26400)
+... Processed 26500 frames (current frame 26500)
+... Processed 26600 frames (current frame 26600)
+... Processed 26700 frames (current frame 26700)
+... Processed 26800 frames (current frame 26800)
+... Processed 26900 frames (current frame 26900)
+... Processed 27000 frames (current frame 27000)
+... Processed 27100 frames (current frame 27100)
+... Processed 27200 frames (current frame 27200)
+... Processed 27300 frames (current frame 27300)
+... Processed 27400 frames (current frame 27400)
+... Processed 27500 frames (current frame 27500)
+... Processed 27600 frames (current frame 27600)
+... Processed 27700 frames (current frame 27700)
+... Processed 27800 frames (current frame 27800)
+... Processed 27900 frames (current frame 27900)
+... Processed 28000 frames (current frame 28000)
+... Processed 28100 frames (current frame 28100)
+... Processed 28200 frames (current frame 28200)
+... Processed 28300 frames (current frame 28300)
+... Processed 28400 frames (current frame 28400)
+... Processed 28500 frames (current frame 28500)
+... Processed 28600 frames (current frame 28600)
+... Processed 28700 frames (current frame 28700)
+... Processed 28800 frames (current frame 28800)
+... Processed 28900 frames (current frame 28900)
+... Processed 29000 frames (current frame 29000)
+... Processed 29100 frames (current frame 29100)
+... Processed 29200 frames (current frame 29200)
+... Processed 29300 frames (current frame 29300)
+... Processed 29400 frames (current frame 29400)
+... Processed 29500 frames (current frame 29500)
+... Processed 29600 frames (current frame 29600)
+... Processed 29700 frames (current frame 29700)
+... Processed 29800 frames (current frame 29800)
+... Processed 29900 frames (current frame 29900)
+... Processed 30000 frames (current frame 30000)
+> End of trajectory reached.
+
+Results
+Processed frames: 30000
+> IDCF state labels:
+  n1: acceptor context with 1 selected proton bound
+  n2: acceptor context with 2 selected protons bound
+  n3: acceptor context with 3 selected protons bound
+> Each state-resolved file correlates exact acceptor-plus-proton-set identities within that state.
++ Saved IDCF results to idcf_raw_molecule_H-H_O-O.dat
++ Saved IDCF results to idcf_raw_molecule_n1_H-H_O-O.dat
++ Saved IDCF results to idcf_raw_molecule_n2_H-H_O-O.dat
++ Saved IDCF results to idcf_raw_molecule_n3_H-H_O-O.dat
+Summarized equilibrium baseline: 0.0013157363
++ Saved IDCF results to idcf_corrected_molecule_H-H_O-O.dat
+  n1 equilibrium baseline: q=0.50000365, combinations=192, B=0.0026041857
++ Saved IDCF results to idcf_corrected_molecule_n1_H-H_O-O.dat
+  n2 equilibrium baseline: q=0.49999271, combinations=18336, B=2.7268363e-05
++ Saved IDCF results to idcf_corrected_molecule_n2_H-H_O-O.dat
+  n3 equilibrium baseline: q=3.6458333e-06, combinations=1161280, B=3.1394955e-12
++ Saved IDCF results to idcf_corrected_molecule_n3_H-H_O-O.dat
